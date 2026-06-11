@@ -204,7 +204,7 @@ class _PersonBrowserPageState extends State<PersonBrowserPage> {
     return Scaffold(
       appBar: AppBar(
         title: Text(
-          "People Browser",
+          "Person Browser",
           style: TextStyle(color: Theme.of(context).colorScheme.onPrimary),
         ),
         backgroundColor: Theme.of(context).colorScheme.primary,
