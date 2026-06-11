@@ -62,13 +62,17 @@ If you are using VS Code, follow these steps to set up the Flutter environment:
 
 The Flutter app package is inside `person_browser/person_browser`.
 
-From the workspace root run:
+A built APK file is also included in this project for direct Android installation in apk_build folder.
+
+To run the app from source, open a terminal and run:
 
 ```bash
 cd person_browser/person_browser
 flutter pub get
 flutter run
 ```
+
+On Android, launch an emulator or connect a physucal device with USB debugging enabled before running the app.
 
 If you open the inner package directly in VS Code, use:
 
