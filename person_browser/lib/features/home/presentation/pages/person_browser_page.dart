@@ -142,6 +142,10 @@ class _PersonBrowserPageState extends State<PersonBrowserPage> {
     );
   }
 
+  Widget _buildEmptyScreen() {
+    return Center(child: Text("No people found in the data"));
+  }
+
   Widget _buildLoadedScreen(List<Person> personList) {
     return RefreshIndicator(
       onRefresh: () async {
@@ -190,6 +194,9 @@ class _PersonBrowserPageState extends State<PersonBrowserPage> {
 
       case PersonDataLoadedState():
         return _buildLoadedScreen(state.persons);
+
+      case PersonEmptyDataState():
+        return _buildEmptyScreen();
 
       case PersonDataErrorState():
         return _buildErrorScreen(state.errorDetail, context);

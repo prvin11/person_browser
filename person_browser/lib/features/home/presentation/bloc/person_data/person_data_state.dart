@@ -12,6 +12,8 @@ class PersonDataLoadedState extends PersonDataState {
   PersonDataLoadedState(this.persons);
 }
 
+class PersonEmptyDataState extends PersonDataState {}
+
 class PersonDataErrorState extends PersonDataState {
   final String errorDetail;
 

@@ -15,6 +15,8 @@ class PersonApiServices {
       final data = response.data;
       if (data is List<dynamic>) {
         return data;
+        // For check the empty state, kindly remove the comment for the below line and test.
+        // return [];
       }
 
       throw ServerFailure('Invalid server response format');

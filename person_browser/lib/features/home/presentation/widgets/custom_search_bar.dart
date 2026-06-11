@@ -21,7 +21,7 @@ class CustomSearchBar extends StatelessWidget {
               spacing: 10,
               children: [
                 Icon(Icons.search),
-                Text("Search Person by Name")
+                Text("Search Person by Name", style: TextStyle(fontSize: 16),)
               ],
             ),
           ),

@@ -12,14 +12,11 @@ class SearchPage extends StatefulWidget {
 
 class _SearchPageState extends State<SearchPage> {
   late List<Person> _filteredPersonList;
-  late FocusNode _focusNode;
 
   @override
   void initState() {
     super.initState();
     _filteredPersonList = List.from(widget.personList);
-    _focusNode = FocusNode();
-    _focusNode.hasFocus;
   }
 
   @override
@@ -50,7 +47,7 @@ class _SearchPageState extends State<SearchPage> {
 
   Widget _buildSearchBar() {
     return SearchBar(
-      focusNode: _focusNode,
+      hintText: "Search Person by Name",
       leading: BackButton(
         onPressed: () {
           Navigator.pop(context);

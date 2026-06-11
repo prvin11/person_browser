@@ -14,7 +14,11 @@ class PersonDataBloc extends Bloc<PersonDataEvent, PersonDataState> {
 
       try {
         final personsList = await personRepository.fetchPersonData();
-        emit(PersonDataLoadedState(personsList));
+        if(personsList.isEmpty){
+          emit(PersonEmptyDataState());
+        } else {
+          emit(PersonDataLoadedState(personsList));
+        }
       } on Failure catch (failure) {
         emit(PersonDataErrorState(failure.message));
       } catch (_) {

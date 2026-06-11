@@ -12,7 +12,7 @@ A Flutter application that lets users browse, search, and view person profiles.
 - `flutter_test` for unit testing
 - `flutter_lints` to keep code quality consistent
 
-> Note: Person data was generated using [Mockaroo](https://mockaroo.com/) and hosted as JSON via GitHub-hosted API; the app fetches this data over REST using `dio`.
+> Note: Person data was generated using [Mockaroo](https://mockaroo.com/) and hosted as JSON via GitHub-hosted API; the app fetches this data over REST using `dio`. Hosted API link [Github-hosted API](https://prvin11.github.io/host_api/mock_persons_data.json)
 
 ## Architecture and Design
 
